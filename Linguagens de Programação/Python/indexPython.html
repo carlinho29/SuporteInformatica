@@ -41,7 +41,6 @@
       line-height: 1.6;
     }
 
-    /* ─── Topbar ─── */
     .topbar {
       background: linear-gradient(180deg, #111111 0%, var(--bg-primary) 100%);
       border-bottom: 1px solid var(--border);
@@ -63,7 +62,6 @@
     }
     .topbar a:hover { color: var(--accent-hover); }
 
-    /* ─── Header ─── */
     .brand-header {
       background: linear-gradient(180deg, #111111 0%, var(--bg-primary) 100%);
       border-bottom: 1px solid var(--border);
@@ -92,8 +90,6 @@
       color: var(--text-primary);
     }
     .brand-header i { color: var(--accent); font-size: 1.6rem; }
-
-    /* ─── Search ─── */
     .search-wrapper { position: relative; }
     .search-input {
       padding: 0.6rem 2.5rem 0.6rem 1rem;
@@ -149,7 +145,6 @@
       color: var(--accent-hover);
     }
 
-    /* ─── Hamburger ─── */
     #hamburger-btn {
       display: none;
       background: var(--bg-card);
@@ -163,7 +158,6 @@
     }
     #hamburger-btn:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* ─── Mobile Drawer ─── */
     #mobile-overlay {
       display: none;
       position: fixed;
@@ -212,7 +206,6 @@
     #close-drawer:hover { color: var(--accent); }
     #mobile-nav-container { padding: 0.75rem; }
 
-    /* ─── Layout ─── */
     main { flex: 1; }
     .main-layout {
       max-width: 1200px;
@@ -222,7 +215,6 @@
       gap: 2rem;
     }
 
-    /* ─── Sidebar ─── */
     #sidebar {
       width: 280px;
       flex-shrink: 0;
@@ -246,7 +238,6 @@
     }
     #main-nav { padding: 0.75rem; }
 
-    /* ─── Nav Items ─── */
     .nav-section { margin-bottom: 0.5rem; }
     .nav-link, .dropdown-btn {
       display: flex;
@@ -320,13 +311,11 @@
       background: var(--accent-dim);
     }
 
-    /* ─── Content Area ─── */
     #content {
       flex: 1;
       min-width: 0;
     }
 
-    /* ─── Content Cards ─── */
     .content-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -367,7 +356,6 @@
       border: 1px solid var(--border);
     }
 
-    /* ─── Code Block ─── */
     .code-block {
       font-family: 'Fira Code', 'Courier New', monospace;
       background: #0d0d0d;
@@ -387,7 +375,6 @@
     .function { color: #dcdcaa; }
     .type     { color: #4ec9b0; }
 
-    /* ─── Info Box ─── */
     .info-box {
       background: var(--accent-dim);
       border-left: 3px solid var(--accent);
@@ -409,7 +396,6 @@
     .info-box li { margin-bottom: 0.25rem; }
     .info-box i { color: var(--accent); margin-right: 0.5rem; }
 
-    /* ─── Grid ─── */
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -428,7 +414,6 @@
     .grid-item:hover { border-color: var(--accent); }
     .grid-item strong { color: var(--accent); }
 
-    /* ─── Links ─── */
     .content-card a {
       color: var(--accent);
       text-decoration: none;
@@ -436,7 +421,6 @@
     }
     .content-card a:hover { color: var(--accent-hover); text-decoration: underline; }
 
-    /* ─── Footer ─── */
     footer {
       background: var(--bg-secondary);
       border-top: 1px solid var(--border);
@@ -462,15 +446,11 @@
     footer a:hover { color: var(--accent-hover); }
     .institution { font-size: 0.78rem !important; color: var(--text-muted) !important; margin-top: 0.75rem; }
 
-    /* ─── Scrollbar ─── */
     ::-webkit-scrollbar { width: 8px; }
     ::-webkit-scrollbar-track { background: var(--bg-primary); }
     ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
     ::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
 
-    /* ════════════════════════════════════════════
-       RESPONSIVE — MOBILE
-       ════════════════════════════════════════════ */
     @media (max-width: 900px) {
       #sidebar { display: none; }
       #hamburger-btn { display: block; }
@@ -508,7 +488,6 @@
   </style>
 </head>
 <body>
-  <!-- Overlay e Drawer para Mobile -->
   <div id="mobile-overlay"></div>
   <div id="mobile-drawer">
     <div class="drawer-header">
@@ -518,7 +497,6 @@
     <div id="mobile-nav-container"></div>
   </div>
 
-  <!-- Barra institucional -->
   <div class="topbar">
     <div class="topbar-inner">
       <span class="hidden sm:inline">IFSULDEMINAS &middot; Campus Poços de Caldas</span>
@@ -528,7 +506,6 @@
     </div>
   </div>
 
-  <!-- Header -->
   <header class="brand-header">
     <div class="header-container">
       <div class="header-title-wrapper">
@@ -602,7 +579,6 @@
             </div>
           </div>
 
-          <!-- Controle de Fluxo -->
           <div class="nav-section">
             <a href="#controle_fluxo" class="dropdown-btn" data-section="controle-fluxo" data-explanation="Estruturas de controle de fluxo em Python.">
               <i class="fas fa-code-branch"></i>
@@ -617,7 +593,6 @@
             </div>
           </div>
 
-          <!-- Funções -->
           <div class="nav-section">
             <a href="#funcoes" class="dropdown-btn" data-section="funcoes" data-explanation="Definição e uso de funções em Python.">
               <i class="fas fa-cogs"></i>
